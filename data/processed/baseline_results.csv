@@ -1,0 +1,6 @@
+model,MAE,RMSE
+Kitchen's guess,688,1176
+Same meal last week,680,1462
+Linear Regression,386,578
+Random Forest,133,201
+"Random Forest tuned (depth=10, leaf=1)",135,205
